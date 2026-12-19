@@ -1,0 +1,638 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Marketing Insight AI | KNN Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <div>
+                <h2>Market<span>AI</span></h2>
+                <p>INTELLIGENCE PLATFORM</p>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MENU UTAMA</div>
+
+        <a href="#dashboard" class="nav-item active">
+            <i class="fa-solid fa-grid-2"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <a href="#prediction" class="nav-item">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Prediksi Pelanggan</span>
+        </a>
+
+        <a href="#about" class="nav-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>Tentang Model</span>
+        </a>
+
+        <div class="sidebar-bottom">
+            <div class="system-card">
+                <div class="system-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div>
+                    <h4>AI System Active</h4>
+                    <p>Model siap digunakan</p>
+                </div>
+
+                <span class="online-dot"></span>
+            </div>
+
+            <div class="sidebar-footer">
+                <span>POWERED BY</span>
+                <h4>K-NEAREST NEIGHBORS</h4>
+                <p>Marketing Prediction System</p>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="dashboard">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Workspace / <span>Dashboard</span></p>
+                <h1>Marketing Intelligence</h1>
+            </div>
+
+            <div class="topbar-right">
+                <div class="live-status">
+                    <span class="online-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+
+                <div class="profile">
+                    <div class="profile-icon">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+
+                    <div>
+                        <h4>Marketing Analyst</h4>
+                        <p>Administrator</p>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-sparkles"></i>
+                    SMART MARKETING ANALYTICS
+                </div>
+
+                <h2>
+                    Understand Customers.<br>
+                    <span>Predict Opportunities.</span>
+                </h2>
+
+                <p>
+                    Manfaatkan teknologi Machine Learning untuk
+                    menganalisis respons pelanggan terhadap kampanye
+                    pemasaran deposito berjangka.
+                </p>
+
+                <a href="#prediction" class="hero-button">
+                    Mulai Prediksi
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="hero-center">
+                    <i class="fa-solid fa-chart-pie"></i>
+                </div>
+
+                <div class="floating-card floating-top">
+                    <i class="fa-solid fa-users"></i>
+                    <div>
+                        <strong>Customer</strong>
+                        <span>Analysis</span>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-bottom">
+                    <i class="fa-solid fa-bullseye"></i>
+                    <div>
+                        <strong>Smart</strong>
+                        <span>Prediction</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <span class="stat-tag">DATASET</span>
+                </div>
+
+                <h2>45,211</h2>
+                <p>Total Data Pelanggan</p>
+                <div class="stat-line blue-line"></div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <span class="stat-tag">ALGORITHM</span>
+                </div>
+
+                <h2>KNN</h2>
+                <p>K-Nearest Neighbors</p>
+                <div class="stat-line purple-line"></div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon cyan">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <span class="stat-tag">OPTIMAL K</span>
+                </div>
+
+                <h2>12</h2>
+                <p>Jumlah Neighbors</p>
+                <div class="stat-line cyan-line"></div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <span class="stat-tag">ACCURACY</span>
+                </div>
+
+                <h2>89.25%</h2>
+                <p>Akurasi Model Pengujian</p>
+                <div class="stat-line green-line"></div>
+            </div>
+
+        </section>
+
+
+        <!-- PREDICTION SECTION -->
+        <section class="prediction-section" id="prediction">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-overline">CUSTOMER ANALYTICS</span>
+                    <h2>Prediksi Respons Pelanggan</h2>
+                    <p>Masukkan informasi pelanggan untuk mendapatkan hasil klasifikasi.</p>
+                </div>
+
+                <div class="model-chip">
+                    <span class="online-dot"></span>
+                    KNN MODEL ACTIVE
+                </div>
+            </div>
+
+
+            <div class="prediction-layout">
+
+                <!-- FORM -->
+                <div class="form-card">
+
+                    <div class="form-card-heading">
+                        <div class="form-heading-icon">
+                            <i class="fa-solid fa-user-plus"></i>
+                        </div>
+
+                        <div>
+                            <h3>Customer Information</h3>
+                            <p>Lengkapi informasi pelanggan di bawah ini.</p>
+                        </div>
+                    </div>
+
+
+                    <form method="POST" action="{{ url_for('index') }}">
+
+                        <div class="form-section-title">
+                            <span>01</span>
+                            Informasi Pribadi
+                        </div>
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label>Usia Pelanggan</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <input type="number" name="age"
+                                           placeholder="Contoh: 35"
+                                           min="18" max="100"
+                                           value="{{ form_data.get('age', '') }}"
+                                           required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Pekerjaan</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                    <select name="job" required>
+                                        <option value="">Pilih pekerjaan</option>
+                                        {% for item in ['admin.', 'blue-collar', 'entrepreneur', 'housemaid', 'management', 'retired', 'self-employed', 'services', 'student', 'technician', 'unemployed', 'unknown'] %}
+                                        <option value="{{ item }}" {% if form_data.get('job') == item %}selected{% endif %}>
+                                            {{ item|replace('-', ' ')|title }}
+                                        </option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Status Pernikahan</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-heart"></i>
+                                    <select name="marital" required>
+                                        <option value="">Pilih status</option>
+                                        {% for item in ['divorced', 'married', 'single'] %}
+                                        <option value="{{ item }}" {% if form_data.get('marital') == item %}selected{% endif %}>
+                                            {{ item|title }}
+                                        </option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Pendidikan</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    <select name="education" required>
+                                        <option value="">Pilih pendidikan</option>
+                                        {% for item in ['primary', 'secondary', 'tertiary', 'unknown'] %}
+                                        <option value="{{ item }}" {% if form_data.get('education') == item %}selected{% endif %}>
+                                            {{ item|title }}
+                                        </option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-section-title">
+                            <span>02</span>
+                            Informasi Keuangan
+                        </div>
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label>Saldo Rekening</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-wallet"></i>
+                                    <input type="number" name="balance"
+                                           placeholder="Contoh: 1500"
+                                           value="{{ form_data.get('balance', '') }}"
+                                           required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Memiliki Pinjaman Rumah?</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-house"></i>
+                                    <select name="housing" required>
+                                        <option value="">Pilih jawaban</option>
+                                        <option value="yes" {% if form_data.get('housing') == 'yes' %}selected{% endif %}>Ya</option>
+                                        <option value="no" {% if form_data.get('housing') == 'no' %}selected{% endif %}>Tidak</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Memiliki Pinjaman Pribadi?</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-credit-card"></i>
+                                    <select name="loan" required>
+                                        <option value="">Pilih jawaban</option>
+                                        <option value="yes" {% if form_data.get('loan') == 'yes' %}selected{% endif %}>Ya</option>
+                                        <option value="no" {% if form_data.get('loan') == 'no' %}selected{% endif %}>Tidak</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-section-title">
+                            <span>03</span>
+                            Riwayat Kampanye Marketing
+                        </div>
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label>Jumlah Kontak Kampanye</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="number" name="campaign"
+                                           placeholder="Contoh: 2"
+                                           min="1"
+                                           value="{{ form_data.get('campaign', '') }}"
+                                           required>
+                                </div>
+                                <small>Jumlah kontak selama kampanye saat ini.</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Hari Sejak Kontak Sebelumnya</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-clock-rotate-left"></i>
+                                    <input type="number" name="pdays"
+                                           placeholder="-1 jika belum pernah"
+                                           min="-1"
+                                           value="{{ form_data.get('pdays', '') }}"
+                                           required>
+                                </div>
+                                <small>Isi -1 jika pelanggan belum pernah dihubungi sebelumnya.</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Jumlah Kontak Sebelumnya</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-comments"></i>
+                                    <input type="number" name="previous"
+                                           placeholder="Contoh: 0"
+                                           min="0"
+                                           value="{{ form_data.get('previous', '') }}"
+                                           required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Hasil Kampanye Sebelumnya</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-chart-column"></i>
+                                    <select name="poutcome" required>
+                                        <option value="">Pilih hasil kampanye</option>
+                                        {% for item in ['failure', 'other', 'success', 'unknown'] %}
+                                        <option value="{{ item }}" {% if form_data.get('poutcome') == item %}selected{% endif %}>
+                                            {{ item|title }}
+                                        </option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-actions">
+                            <button type="reset" class="reset-button">
+                                <i class="fa-solid fa-rotate-left"></i>
+                                Reset Form
+                            </button>
+
+                            <button type="submit" class="predict-button">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                Analisis & Prediksi
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- RESULT PANEL -->
+                <div class="result-column">
+
+                    <div class="result-card">
+
+                        <div class="result-top">
+                            <div>
+                                <span class="section-overline">PREDICTION OUTPUT</span>
+                                <h3>Hasil Analisis AI</h3>
+                            </div>
+
+                            <div class="result-icon">
+                                <i class="fa-solid fa-chart-pie"></i>
+                            </div>
+                        </div>
+
+                        {% if hasil %}
+
+                            <div class="result-display {{ status }}">
+                                {% if status == 'success' %}
+                                    <div class="result-symbol">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                {% elif status == 'warning' %}
+                                    <div class="result-symbol">
+                                        <i class="fa-solid fa-user-minus"></i>
+                                    </div>
+                                {% else %}
+                                    <div class="result-symbol">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+                                {% endif %}
+
+                                <span class="result-label">HASIL PREDIKSI</span>
+                                <h2>{{ hasil }}</h2>
+                                <p>{{ detail }}</p>
+                            </div>
+
+                            {% if status != 'error' %}
+                            <div class="result-insight">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                <div>
+                                    <strong>Marketing Insight</strong>
+                                    <p>
+                                        Hasil ini merupakan prediksi berdasarkan
+                                        pola data pelanggan yang dipelajari oleh
+                                        model KNN.
+                                    </p>
+                                </div>
+                            </div>
+                            {% endif %}
+
+                        {% else %}
+
+                            <div class="empty-result">
+                                <div class="empty-illustration">
+                                    <div class="empty-circle">
+                                        <i class="fa-solid fa-chart-line"></i>
+                                    </div>
+                                    <span class="decor decor-one"></span>
+                                    <span class="decor decor-two"></span>
+                                </div>
+
+                                <h3>Menunggu Analisis</h3>
+                                <p>
+                                    Masukkan data pelanggan pada formulir
+                                    untuk melihat hasil prediksi respons
+                                    terhadap penawaran deposito.
+                                </p>
+
+                                <div class="empty-status">
+                                    <span class="online-dot"></span>
+                                    AI READY TO ANALYZE
+                                </div>
+                            </div>
+
+                        {% endif %}
+
+                    </div>
+
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+
+                        <div>
+                            <h4>Model Information</h4>
+                            <p>Algoritma K-Nearest Neighbors dengan nilai K = 12.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="info-card">
+                        <div class="info-icon purple-info">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+
+                        <div>
+                            <h4>Prediction Objective</h4>
+                            <p>Mengklasifikasikan respons pelanggan terhadap deposito berjangka.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+
+            <div class="about-heading">
+                <span class="section-overline">ABOUT THE TECHNOLOGY</span>
+                <h2>Behind the Intelligence</h2>
+                <p>Teknologi yang digunakan dalam sistem prediksi pemasaran ini.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>K-Nearest Neighbors</h3>
+                    <p>
+                        Algoritma Machine Learning yang menentukan
+                        kelas data berdasarkan tetangga terdekat.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon purple-about">
+                        <i class="fa-solid fa-arrows-up-down-left-right"></i>
+                    </div>
+                    <h3>StandardScaler</h3>
+                    <p>
+                        Proses normalisasi fitur agar setiap variabel
+                        memiliki skala yang sebanding.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon green-about">
+                        <i class="fa-solid fa-chart-simple"></i>
+                    </div>
+                    <h3>Classification</h3>
+                    <p>
+                        Mengelompokkan pelanggan ke dalam kelas
+                        berlangganan atau tidak berlangganan deposito.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-brand">
+                <i class="fa-solid fa-chart-line"></i>
+                Marketing Insight AI
+            </div>
+
+            <p>TA-10 Machine Learning | KNN Classification</p>
+
+            <span>Built with Flask & Scikit-Learn</span>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
